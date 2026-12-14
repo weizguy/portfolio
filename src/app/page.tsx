@@ -23,7 +23,8 @@ export default function Home() {
           © {new Date().getFullYear()} Dave Weizenegger.{' '}
           <a
             href="/resume.pdf"
-            download
+            target="_blank"
+            rel="noopener noreferrer"
             className="hover:text-accent transition-colors"
           >
             (Resume)

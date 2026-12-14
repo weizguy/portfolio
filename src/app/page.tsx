@@ -20,8 +20,14 @@ export default function Home() {
       </main>
       <footer className="w-full py-8 text-center border-t border-border mt-20">
         <p className="text-sm text-muted font-mono">
-          © {new Date().getFullYear()} Dave Weizenegger. Built with Nextjs &
-          Tailwind.
+          © {new Date().getFullYear()} Dave Weizenegger.{' '}
+          <a
+            href="/resume.pdf"
+            download
+            className="hover:text-accent transition-colors"
+          >
+            (Resume)
+          </a>
         </p>
       </footer>
     </div>
